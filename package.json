@@ -1,0 +1,28 @@
+{
+  "name": "faith-connect-backend",
+  "version": "1.0.0",
+  "description": "A simple Node.js backend for Faith Connect, built with TypeScript and Express.",
+  "main": "dist/server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node dist/server.js",
+    "build": "tsc",
+    "dev": "ts-node src/server.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git@github.com-personal:erinpaul2002/faith-connect-backend.git"
+  },
+  "keywords": [],
+  "author": "Erin Paul Manjaly",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.0.9",
+    "ts-node": "^10.9.2"
+  }
+}
